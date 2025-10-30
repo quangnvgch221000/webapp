@@ -1,0 +1,15 @@
+<h1>Welcome to Lab 1</h1>
+
+<h2>Categories (sample)</h2>
+<ul>
+  {{#each categories}}
+    <li>{{this.name}}</li>
+  {{/each}}
+</ul>
+
+<h2>Products (sample)</h2>
+<ul>
+  {{#each products}}
+    <li>{{this.name}} - {{#if this.category}}{{this.category.name}}{{else}}No category{{/if}}</li>
+  {{/each}}
+</ul>

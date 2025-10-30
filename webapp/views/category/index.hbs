@@ -1,0 +1,17 @@
+<h1>Categories</h1>
+<a href="/category/add">Add new</a>
+<table>
+  <thead><tr><th>Name</th><th>Description</th><th>Actions</th></tr></thead>
+  <tbody>
+    {{#each categories}}
+      <tr>
+        <td>{{this.name}}</td>
+        <td>{{this.description}}</td>
+        <td>
+          <a href="/category/edit/{{this._id}}">Edit</a> |
+          <a href="/category/delete/{{this._id}}" onclick="return confirm('Delete?')">Delete</a>
+        </td>
+      </tr>
+    {{/each}}
+  </tbody>
+</table>

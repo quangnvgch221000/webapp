@@ -1,0 +1,20 @@
+<h1>Edit Product</h1>
+<form method="post" action="/product/edit/{{product._id}}">
+  <label>Name</label><br>
+  <input name="name" required value="{{product.name}}">
+  <br>
+  <label>Price</label><br>
+  <input name="price" type="number" step="0.01" value="{{product.price}}">
+  <br>
+  <label>Category</label><br>
+  <select name="category" required>
+    {{#each categories}}
+      <option value="{{this._id}}" {{#ifEqual this._id ../product.category}}selected{{/ifEqual}}>{{this.name}}</option>
+    {{/each}}
+  </select>
+  <br>
+  <label>Description</label><br>
+  <textarea name="description">{{product.description}}</textarea>
+  <br>
+  <button type="submit">Update</button>
+</form>

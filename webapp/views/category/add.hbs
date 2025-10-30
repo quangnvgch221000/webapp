@@ -1,0 +1,11 @@
+<h1>Add Category</h1>
+{{#if error}}<p style="color:red">{{error}}</p>{{/if}}
+<form method="post" action="/category/add">
+  <label>Name</label><br>
+  <input name="name" required value="{{form.name}}">
+  <br>
+  <label>Description</label><br>
+  <textarea name="description">{{form.description}}</textarea>
+  <br>
+  <button type="submit">Save</button>
+</form>
